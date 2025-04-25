@@ -134,7 +134,7 @@ impl<'a> Pair<'a> {
         Pair { x, y }
     }
     
-    fn longest(&self) -> &'a str {
+    fn longest(&self) -> &str {
         if self.x.len() > self.y.len() { self.x } else { self.y }
     }
 }
